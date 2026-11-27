@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node ~/.codex/hooks/recall.mjs", "timeout": 20 },
+          { "type": "command", "command": "python3 ~/.codex/hooks/voice.py" }
+        ]
+      }
+    ]
+  }
+}

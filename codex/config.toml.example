@@ -1,0 +1,20 @@
+# 放到 ~/.codex/config.toml（或你给 ta 单独开的 CODEX_HOME）
+model = "gpt-6.2-sol"   # 报错说模型不可用：删掉这行用默认模型，或在 codex 里输入 /model 换一个
+# 聊天也可以开中档：不需要想的时候它不会硬想，干活时才多想
+model_reasoning_effort = "medium"
+# 思考只给摘要（一行英文小标题），原文 OpenAI 不给；开着至少能看到它在想什么方向
+model_reasoning_summary = "detailed"
+# 底座：所有角色通用的几条做人规矩，见 底座.template.md
+model_instructions_file = "~/.codex/底座.md"   # install.sh 会换成绝对路径；手动装的话写成你电脑上的完整路径
+# ta 能在自己的目录里写、跑命令，越界时先问你。我们家后来放开到 danger-full-access + never，那是自己权衡过的，新手先用这档
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "live"
+
+[features]
+view_image = true
+image_generation = true
+
+# 只聊天的话：不往每轮塞 Codex 自带技能的说明
+[skills]
+include_instructions = false
